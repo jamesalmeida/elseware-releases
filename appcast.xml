@@ -5,5 +5,19 @@
     <link>https://raw.githubusercontent.com/jamesalmeida/elseware-releases/main/appcast.xml</link>
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
+    <item>
+      <title>Version 0.1.0 (2026.12.22.5)</title>
+      <pubDate>Tue, 22 Dec 2026 22:01:27 GMT</pubDate>
+      <sparkle:version>2026.12.22.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Full Elseware bundle ID, app bundle, Sparkle feed, and protocol migration (iOS + Mac; clean install and re-pair required).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;New Elseware bundle IDs and app bundles (iOS + Mac):&lt;/strong&gt; migrates the iOS app to &lt;code&gt;link.elseware&lt;/code&gt; (new TestFlight app &lt;strong&gt;Elseware: Remote Desktop&lt;/strong&gt;) and the Mac host to &lt;code&gt;link.elseware.mac&lt;/code&gt; (&lt;code&gt;Elseware.app&lt;/code&gt;, with &lt;code&gt;ElsewareDaemon&lt;/code&gt; / &lt;code&gt;ElsewareSessionAgent&lt;/code&gt; under &lt;code&gt;link.elseware.daemon&lt;/code&gt; / &lt;code&gt;link.elseware.agent&lt;/code&gt;). Because the bundle IDs changed, install both apps fresh, grant macOS permissions for &lt;strong&gt;Elseware&lt;/strong&gt;, and re-pair your devices.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New Sparkle update feed (Mac):&lt;/strong&gt; moves Mac updates and DMGs to &lt;code&gt;elseware-releases&lt;/code&gt; (&lt;code&gt;Elseware-&amp;lt;version&amp;gt;-&amp;lt;build&amp;gt;.dmg&lt;/code&gt;) so future Mac updates install seamlessly onto &lt;code&gt;Elseware.app&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clean Elseware network, pairing, and protocol identifiers (iOS + Mac):&lt;/strong&gt; migrates Bonjour discovery (&lt;code&gt;_elseware._tcp&lt;/code&gt;), pairing links and QR codes (&lt;code&gt;elseware://&lt;/code&gt;, &lt;code&gt;ELSEWARE:&lt;/code&gt;), Keychain/storage namespaces, OSLog subsystem (&lt;code&gt;Elseware&lt;/code&gt;), and Noise/signaling protocol labels (&lt;code&gt;Elseware/1&lt;/code&gt;). Both iOS and Mac must be on Build &lt;code&gt;2026.12.22.5&lt;/code&gt; or later to pair and connect.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.22.5/Elseware-0.1.0-2026.12.22.5.dmg" length="23572528" type="application/octet-stream" sparkle:edSignature="Q5Wzb9X1zgQeGN/MEmL0A9T46nIakkrO7BweYY9akpqZSc0v2p23RwMoA3m9+bgV6veeqHKYsm0DkdpMMWHwCg==" />
+    </item>
   </channel>
 </rss>
