@@ -6,6 +6,20 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.22.6)</title>
+      <pubDate>Tue, 22 Dec 2026 22:39:47 GMT</pubDate>
+      <sparkle:version>2026.12.22.6</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fix macOS Input Monitoring request &amp;amp; Quit-and-Reopen flow, and live Tailscale reachability updates on iOS &amp;amp; Mac (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Fix Input Monitoring Request Access button (Mac):&lt;/strong&gt; &lt;strong&gt;Request Access&lt;/strong&gt; on Input Monitoring now calls both &lt;code&gt;CGRequestListenEventAccess&lt;/code&gt; and &lt;code&gt;IOHIDRequestAccess&lt;/code&gt; to register Elseware with TCC and opens System Settings → Privacy &amp;amp; Security → Input Monitoring directly when not yet granted, plus shows the &lt;strong&gt;Quit &amp;amp; Reopen&lt;/strong&gt; bar after interaction.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reopen Permissions window after Quit &amp;amp; Reopen (Mac):&lt;/strong&gt; records a short-lived one-shot flag whenever you quit from the Permissions window (including via macOS System Settings' native &lt;strong&gt;Quit &amp;amp; Reopen&lt;/strong&gt; alert after enabling Input Monitoring), so Elseware reopens directly to Permissions even when required grants are already enabled.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Live Tailscale reachability detection (iOS + Mac):&lt;/strong&gt; monitors &lt;code&gt;NWPathMonitor&lt;/code&gt; transitions (with follow-up settle checks and &lt;code&gt;IFF_UP&lt;/code&gt; tunnel detection) plus refreshes on session dismissal so switching off Wi-Fi onto cellular + Tailscale updates &lt;strong&gt;Your Macs&lt;/strong&gt; automatically from Wi-Fi to &lt;strong&gt;Tailscale&lt;/strong&gt; instead of showing a stale Offline notice.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.22.6/Elseware-0.1.0-2026.12.22.6.dmg" length="23582899" type="application/octet-stream" sparkle:edSignature="A0ruQRqk3MsR2iEKvHfXpXbN4r8RlRgVtLEr9ifweXD7N620cSo/yiZnbe8tXGIAPhsQoUZGqMLs4OpRR46sAg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.22.5)</title>
       <pubDate>Tue, 22 Dec 2026 22:01:27 GMT</pubDate>
       <sparkle:version>2026.12.22.5</sparkle:version>
