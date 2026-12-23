@@ -6,6 +6,18 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.22.8)</title>
+      <pubDate>Wed, 23 Dec 2026 03:23:49 GMT</pubDate>
+      <sparkle:version>2026.12.22.8</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fix false "Couldn't put all windows back" restore failures on fixed-size macOS dialogs (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Skip non-settable and already-matching window attributes on restore (Mac):&lt;/strong&gt; checks &lt;code&gt;AXUIElementIsAttributeSettable&lt;/code&gt; for window position and size during restore, skips resizing fixed-size dialogs and panels (where AppKit otherwise returns &lt;code&gt;kAXErrorFailure&lt;/code&gt; &lt;code&gt;-25200&lt;/code&gt;), avoids redundant Accessibility writes for dimensions that already match the pre-session snapshot, and cleanly skips windows closed mid-restore (&lt;code&gt;kAXErrorInvalidUIElement&lt;/code&gt;) so sessions no longer get stuck in &lt;strong&gt;Couldn't put all windows back&lt;/strong&gt; blocking subsequent connections. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.22.8/Elseware-0.1.0-2026.12.22.8.dmg" length="21964874" type="application/octet-stream" sparkle:edSignature="9uA63gnXq7jREXvImY1NXSSJT6NRHKLVeCiq+MWCwWVXTmkI7mFtUhZC8+SiQPdcjb4/et/vdW++gTy1aS5xBQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.22.7)</title>
       <pubDate>Wed, 23 Dec 2026 01:49:59 GMT</pubDate>
       <sparkle:version>2026.12.22.7</sparkle:version>
