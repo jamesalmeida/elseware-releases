@@ -6,6 +6,19 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.22.7)</title>
+      <pubDate>Wed, 23 Dec 2026 01:49:59 GMT</pubDate>
+      <sparkle:version>2026.12.22.7</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Filled loading-screen-matched menu-bar portal icons and redesigned macOS DMG installer window (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Filled, loading-screen-matched menu-bar portal icons (Mac):&lt;/strong&gt; fills the interior of every macOS menu-bar portal icon (including adaptive White) with a luminous swirling vortex core so the icon stays clearly visible on both light and dark menu bars, and gives each colored swatch its closest loading-screen portal style — Orange (fiery sling-ring Portal), Green (bubbling Acid Vortex), Blue (crackling Spatial Wormhole), Gold (molten Golden Rift), Purple &amp;amp; Pink (drifting Arcane Vortex), and Red (jagged Antiverse Tear).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Redesigned macOS DMG installer window (Mac):&lt;/strong&gt; replaces the default blank Finder folder with a branded Elseware dark portal background (HiDPI &lt;code&gt;1x&lt;/code&gt;/&lt;code&gt;2x&lt;/code&gt; Retina artwork), custom Elseware volume icon, framed &lt;code&gt;Elseware&lt;/code&gt; → &lt;code&gt;Applications&lt;/code&gt; drag-to-install pedestals with high-contrast label pills, and clean compact window sizing. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.22.7/Elseware-0.1.0-2026.12.22.7.dmg" length="21958889" type="application/octet-stream" sparkle:edSignature="iPh3PiIWDQY7tJgkn/ocQfvWGITd7Lhk+oN/jL4JLzWJOoUlgQ5gdCoq5C0AUO4biyVP9bSEsKSiqh3/rICRBA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.22.6)</title>
       <pubDate>Tue, 22 Dec 2026 22:39:47 GMT</pubDate>
       <sparkle:version>2026.12.22.6</sparkle:version>
