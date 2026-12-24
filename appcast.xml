@@ -6,6 +6,19 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.23.2)</title>
+      <pubDate>Thu, 24 Dec 2026 04:32:29 GMT</pubDate>
+      <sparkle:version>2026.12.23.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Opt-in local client-side cursor toggle for instant pointer response on slower connections, plus playful connecting headlines (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Local cursor live toggle (iOS + Mac):&lt;/strong&gt; adds an off-by-default &lt;strong&gt;Local cursor&lt;/strong&gt; switch (saved per paired Mac) in iOS Session Settings (both the Pointer Speed quick panel and &lt;strong&gt;More settings &amp;gt; Keyboard &amp;amp; trackpad&lt;/strong&gt;) and in Mac Quick Settings (&lt;strong&gt;Input&lt;/strong&gt;). Turning it on hides the cursor from the video stream in place without restarting capture and renders the synced macOS cursor shape locally on the client (crisp vector overlay on iPhone, iPad, and Duo; native &lt;code&gt;NSCursor&lt;/code&gt; on Mac-to-Mac, plus a locked-pointer overlay) for zero-lag pointer movement on Tailscale, cellular, and relay links.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Playful connecting headlines &amp;amp; cleaner loading gallery (iOS + Mac):&lt;/strong&gt; randomizes fun connecting screen headlines on each connection attempt and removes Nether Archway, Upside-Down Rift, and Time Vortex from the iOS loading-screen gallery.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.23.2/Elseware-0.1.0-2026.12.23.2.dmg" length="22144003" type="application/octet-stream" sparkle:edSignature="orjN1TGGuH2ZkzUv3BPWSjDy46nP3spYCzApltA5QXQ8CrZvGucJ0Ooo0WX4bLweAjgJZR0mprQsFl2oUug1BA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.22.8)</title>
       <pubDate>Wed, 23 Dec 2026 03:23:49 GMT</pubDate>
       <sparkle:version>2026.12.22.8</sparkle:version>
