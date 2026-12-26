@@ -6,6 +6,20 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.26.1)</title>
+      <pubDate>Sat, 26 Dec 2026 20:27:01 GMT</pubDate>
+      <sparkle:version>2026.12.26.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Windows &amp;amp; Linux cross-platform client polish, Dark Portal loading screen, and iPadOS hardware trackpad/mouse support (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Windows &amp;amp; Linux cross-platform client polish (iOS + Mac):&lt;/strong&gt; renames &lt;strong&gt;Your Macs&lt;/strong&gt; to &lt;strong&gt;Your Devices&lt;/strong&gt;, swaps macOS traffic lights for Windows 11 caption controls (&lt;code&gt;—&lt;/code&gt;, &lt;code&gt;□&lt;/code&gt;, &lt;code&gt;×&lt;/code&gt;) when connected to a Windows PC (and neutral controls on Linux), and adapts on-screen keyboard modifier keycaps (&lt;code&gt;ctrl&lt;/code&gt;/&lt;code&gt;alt&lt;/code&gt;/&lt;code&gt;win&lt;/code&gt; on Windows, &lt;code&gt;ctrl&lt;/code&gt;/&lt;code&gt;alt&lt;/code&gt;/&lt;code&gt;super&lt;/code&gt; on Linux, &lt;code&gt;⌃&lt;/code&gt;/&lt;code&gt;⌥&lt;/code&gt;/&lt;code&gt;⌘&lt;/code&gt; on macOS).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dark Portal loading screen (iOS):&lt;/strong&gt; adds the new &lt;strong&gt;Dark Portal&lt;/strong&gt; homage to Outland in the loading-screen gallery, complete with blazing Outland twilight sky, sculpted stone gateway, swirling fel-green starry vortex, and plunge-through reveal.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;iPadOS hardware trackpad &amp;amp; mouse pointer support (iOS):&lt;/strong&gt; forwards Magic Keyboard trackpad and Bluetooth/USB mouse hover, clicks, right-click, scroll, and pinch gestures directly to the remote desktop while hiding the local iPadOS cursor over the video surface.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.26.1/Elseware-0.1.0-2026.12.26.1.dmg" length="22167673" type="application/octet-stream" sparkle:edSignature="j/O76ZUaB+J+Tf7q07ipwO3x6krHNEVgc5SsWSoVWRW7Y8tFwWMyJlOoqMdSL8Xwfvh9zrAtVKoR/bH6plCIAw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.23.2)</title>
       <pubDate>Thu, 24 Dec 2026 04:32:29 GMT</pubDate>
       <sparkle:version>2026.12.23.2</sparkle:version>
