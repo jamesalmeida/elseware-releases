@@ -6,6 +6,20 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.26.3)</title>
+      <pubDate>Sun, 27 Dec 2026 05:19:06 GMT</pubDate>
+      <sparkle:version>2026.12.26.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Automatic numeric keypad on numeric/PIN fields, macOS Command-Tab switching while connected, and Windows System Service &amp;amp; tray polish (iOS + Mac + Windows).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Automatic numeric keypad (iOS + Mac + Windows):&lt;/strong&gt; adds privacy-safe numeric field detection (&lt;code&gt;text_input_hint&lt;/code&gt; &lt;code&gt;0x2C&lt;/code&gt;, never reading field text or values) on macOS and Windows hosts so iOS automatically switches to a large 4-column &lt;strong&gt;Numeric Keypad&lt;/strong&gt; (and &lt;code&gt;.numberPad&lt;/code&gt;/&lt;code&gt;.decimalPad&lt;/code&gt; in iOS System Keyboard mode) on PIN, integer, and decimal inputs, with a one-tap &lt;strong&gt;&lt;code&gt;123&lt;/code&gt; / &lt;code&gt;ABC&lt;/code&gt;&lt;/strong&gt; switch on the shortcut bar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;macOS &lt;code&gt;Command-Tab&lt;/code&gt; &amp;amp; Dock presence while connected (Mac):&lt;/strong&gt; shows Elseware in macOS &lt;strong&gt;&lt;code&gt;Command-Tab&lt;/code&gt;&lt;/strong&gt; and the Dock whenever a remote session window is open (and focuses the session window on Dock click), returning cleanly to menu-bar-only mode when the last session window closes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Windows System Service, crisp portal tray icon &amp;amp; updater fallback (&lt;code&gt;win-0.1.0-2026.12.26.3&lt;/code&gt;):&lt;/strong&gt; adds one-click optional &lt;code&gt;LocalSystem&lt;/code&gt; Windows Service setup (enabling remote clicks and typing on Windows Security / Hello PIN prompts, UAC dialogs, Task Manager, elevated Admin apps, and the Lock Screen while preserving existing pairings), enlarges and sharpens the 4x anti-aliased portal tray icon with proper Light/Dark taskbar detection under &lt;code&gt;LocalSystem&lt;/code&gt;, and adds an automatic GitHub API fallback + &lt;code&gt;NO_PROXY&lt;/code&gt; mode for reliable Windows self-updates.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.26.3/Elseware-0.1.0-2026.12.26.3.dmg" length="22299922" type="application/octet-stream" sparkle:edSignature="B4f900imsXXgVzMPmRVypZggCxxjnvQurWRVHWsxwwb0Af/R6GXSOxvHkczybNy9cX2Iy/Yaeq3Dn3+dOsCXCA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.26.2)</title>
       <pubDate>Sun, 27 Dec 2026 03:11:48 GMT</pubDate>
       <sparkle:version>2026.12.26.2</sparkle:version>
