@@ -2,8 +2,8 @@
     "version":  "0.1.0",
     "build":  "2026.12.26.2",
     "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.26.2/Elseware-Windows-0.1.0-2026.12.26.2-x64.zip",
-    "sha256":  "1438abf7587a2aa9a11e368b428750269ffb96342a00b9cf4f75d8b23a296800",
-    "ed25519_signature":  "2KuibSuHGxmT9oVdpvnVY4haZxCS9w5WsfoEQwZo/S+wq2a4DhVtZL8Oq5GQut6i/24lfvygrU9217i7o3/KCA==",
-    "length":  2185524,
+    "sha256":  "9f2c42151af448e376ebb60da4d4c707c4a39bcab202fc688b5c2ed768bdfe8d",
+    "ed25519_signature":  "WVoHbiIUE58KGR6dN7GkzOXNyLZoNk2P1pfB8PKMA+BarSO8x+N1Qw77g5ocLQ44a/O52qMi7P7vhk1F3MfWAg==",
+    "length":  2185608,
     "notes":  "Device Settings \u0026 per-device Dynamic display toggle, cross-platform \"Your Devices\" copy, Windows Start button, and Windows host parity \u0026 self-updater (iOS + Mac + Windows)."
 }
