@@ -6,6 +6,20 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.26.2)</title>
+      <pubDate>Sun, 27 Dec 2026 03:11:48 GMT</pubDate>
+      <sparkle:version>2026.12.26.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Device Settings &amp;amp; per-device Dynamic display toggle, cross-platform "Your Devices" copy, Windows Start button, and Windows host parity &amp;amp; self-updater (iOS + Mac + Windows).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Device Settings &amp;amp; per-device Dynamic display toggle (iOS + Mac):&lt;/strong&gt; renames &lt;strong&gt;Details&lt;/strong&gt; to &lt;strong&gt;Device Settings&lt;/strong&gt; and adds a per-device &lt;strong&gt;Dynamic display&lt;/strong&gt; toggle (honored on both macOS and Windows hosts) so you can disable virtual/dynamic display resizing per machine and stream its native screen as-is.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cross-platform "Your Devices" copy &amp;amp; Windows Start button (iOS + Mac):&lt;/strong&gt; updates client copy throughout the apps from Mac-only wording to &lt;strong&gt;Device / Devices / computer&lt;/strong&gt;, and adds a dedicated &lt;strong&gt;Start&lt;/strong&gt; button right next to &lt;strong&gt;Hide keyboard&lt;/strong&gt; on the shortcut bar when connected to a Windows PC.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Windows host parity &amp;amp; self-updater (&lt;code&gt;win-0.1.0-2026.12.26.2&lt;/code&gt;):&lt;/strong&gt; switches the optional Virtual Display Driver to sole active primary display (fixing clicks, desktop/dock visibility, and first-connect attach), auto-hides the Windows 11 taskbar during sessions, adds the swirling portal tray icon with 8 color choices, and adds Ed25519-signed self-updates &amp;amp; remote updates from iOS/Mac.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.26.2/Elseware-0.1.0-2026.12.26.2.dmg" length="22219964" type="application/octet-stream" sparkle:edSignature="NSDPyEkhMfsjN+oO6igocw7W1LtWCOBoQkNGvxePQJxe8kUKc8HoZ0cu+HzniBjRgtAJdjfagYYi6yawLv2uCg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.26.1)</title>
       <pubDate>Sat, 26 Dec 2026 20:27:01 GMT</pubDate>
       <sparkle:version>2026.12.26.1</sparkle:version>
