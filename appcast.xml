@@ -6,6 +6,20 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.27.1)</title>
+      <pubDate>Sun, 27 Dec 2026 16:49:29 GMT</pubDate>
+      <sparkle:version>2026.12.27.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Windows-native Quick Actions, reliable Windows dock &amp;amp; folder buttons, and marketing site updates (iOS + Mac + Windows).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Windows Quick Actions &amp;amp; Search Apps (iOS + Mac):&lt;/strong&gt; adapts the Quick Actions drawer and key chords when connected to Windows — &lt;strong&gt;Undo / Redo / Copy / Paste&lt;/strong&gt; send &lt;code&gt;Ctrl+Z&lt;/code&gt; / &lt;code&gt;Ctrl+Y&lt;/code&gt; / &lt;code&gt;Ctrl+C&lt;/code&gt; / &lt;code&gt;Ctrl+V&lt;/code&gt;, &lt;strong&gt;Snip&lt;/strong&gt; opens Windows Snipping Tool (&lt;code&gt;Win+Shift+S&lt;/code&gt;), &lt;strong&gt;Screen&lt;/strong&gt; saves a full-screen shot (&lt;code&gt;Win+PrintScreen&lt;/code&gt; with a &lt;strong&gt;Screenshot saved&lt;/strong&gt; toast), &lt;strong&gt;Search&lt;/strong&gt; opens Windows Search (&lt;code&gt;Win+S&lt;/code&gt;), &lt;strong&gt;Task View&lt;/strong&gt; opens all windows (&lt;code&gt;Win+Tab&lt;/code&gt;), &lt;strong&gt;Home&lt;/strong&gt; labels &lt;strong&gt;User folder&lt;/strong&gt;, and Search Apps offers &lt;strong&gt;Open Search&lt;/strong&gt; instead of Spotlight.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Windows dock &amp;amp; folder fixes (&lt;code&gt;win-0.1.0-2026.12.27.1&lt;/code&gt;):&lt;/strong&gt; fixes Tokio worker thread desktop attachment under the &lt;code&gt;LocalSystem&lt;/code&gt; Windows Service so open apps never disappear from the dock after UAC/PIN prompts, resolves real user folders (including OneDrive-redirected Downloads, Documents, Desktop, and Home) via the active console user's token and launches File Explorer / Start Menu apps as the logged-in user, and maps &lt;code&gt;PrintScreen&lt;/code&gt; (&lt;code&gt;VK_SNAPSHOT&lt;/code&gt;) for &lt;code&gt;Win+PrintScreen&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Marketing site (&lt;code&gt;elseware.link&lt;/code&gt;):&lt;/strong&gt; updates the live Vercel marketing site and static site for macOS, Windows, iOS, and iPadOS (with Linux coming soon).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.27.1/Elseware-0.1.0-2026.12.27.1.dmg" length="22269349" type="application/octet-stream" sparkle:edSignature="A/RzN9gAUrwCLpqCEZ+lNywrXQl5A0FPXPyPiOBwYWYLqAbd2EWkalrrpzr1tMh9hQzQr2wxVmffeVJ9rmYUAw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.26.3)</title>
       <pubDate>Sun, 27 Dec 2026 05:19:06 GMT</pubDate>
       <sparkle:version>2026.12.26.3</sparkle:version>
