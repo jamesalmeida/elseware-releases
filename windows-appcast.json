@@ -1,9 +1,9 @@
 ﻿{
     "version":  "0.1.0",
-    "build":  "2026.12.26.1",
-    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.26.1/Elseware-Windows-0.1.0-2026.12.26.1-x64.zip",
-    "sha256":  "7ae02eb7712805119baeb8a30b033e14f9fd8446ad995cbd4a43507a8d3d75c2",
-    "ed25519_signature":  "Fjqqpqc38QloomrAUWwE8LcC0U2pN1+2obHJDcgp+wbYpR1yz2bKrZ14+XF6VVXb9rbAAMbwUfYZb/Q5gx5eCQ==",
-    "length":  2187031,
-    "notes":  "â€” Windows \u0026 Linux cross-platform client polish, Dark Portal loading screen, and iPadOS hardware trackpad/mouse support (iOS + Mac)."
+    "build":  "2026.12.26.2",
+    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.26.2/Elseware-Windows-0.1.0-2026.12.26.2-x64.zip",
+    "sha256":  "0ec2c4e9ed4ac927512d65bc0ce51c9c0882a21c415c6c5b115093ee75e27aa7",
+    "ed25519_signature":  "vdwQIxGqUC/SoKkdQ69Xxj/O+W+FGTRBVWOA0JmnqkSfrt0yjkiW4IBZiFJE5KGGsU5Y85OCr9N6DcDGwWNWDw==",
+    "length":  2187041,
+    "notes":  "â€” Device Settings \u0026 per-device Dynamic display toggle, cross-platform \"Your Devices\" copy, Windows Start button, and Windows host parity \u0026 self-updater (iOS + Mac + Windows)."
 }
