@@ -6,6 +6,19 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.28.5)</title>
+      <pubDate>Mon, 28 Dec 2026 16:46:37 GMT</pubDate>
+      <sparkle:version>2026.12.28.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fix Files &amp;amp; Terminal presentation loop and Windows local cursor on headless PCs (iOS + Mac + Windows).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Reliable Remote Files &amp;amp; Terminal opening (iOS + Mac):&lt;/strong&gt; fixes an infinite dismiss/re-present flashing loop when opening Remote Files or Terminal from a device card (#403).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Windows local cursor on headless PCs (&lt;code&gt;win-0.1.0-2026.12.28.5&lt;/code&gt;):&lt;/strong&gt; keeps client-side local cursor visible on Windows PCs without a physical mouse attached (&lt;code&gt;SM_MOUSEPRESENT == 0&lt;/code&gt;), adds Lock Screen/UAC desktop attachment and window-class cursor shape fallback, and matches macOS position-resync throttling (#404).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.28.5/Elseware-0.1.0-2026.12.28.5.dmg" length="23180164" type="application/octet-stream" sparkle:edSignature="etdDO3KNqJGaG3Z/2Wh2V8RWRg/61tt2Jd8zdvu34DA9RnSC8NHmcriBhHWiko62saPg/x+EVzRhlq/58g16Cg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.28.4)</title>
       <pubDate>Mon, 28 Dec 2026 14:58:33 GMT</pubDate>
       <sparkle:version>2026.12.28.4</sparkle:version>
