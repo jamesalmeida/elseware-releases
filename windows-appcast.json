@@ -1,9 +1,9 @@
 {
     "version":  "0.1.0",
-    "build":  "2026.12.28.5",
-    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.28.5/Elseware-Windows-0.1.0-2026.12.28.5-x64.zip",
-    "sha256":  "095e700824b7f6aa2afd118ab308bc00a393b2cd0a0da5a9ce8afea43bedb84b",
-    "ed25519_signature":  "qBQtxm0gBYRGUFx2JArejMS6EtTO5lBybjzqSXPhQFlTQm+ClkyNjo9UvfklONKSllKfofsMut+BBw2OYar1Bg==",
-    "length":  2249549,
-    "notes":  "Fix Files \u0026 Terminal presentation loop and Windows local cursor on headless PCs (iOS + Mac + Windows)."
+    "build":  "2026.12.28.7",
+    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.28.7/Elseware-Windows-0.1.0-2026.12.28.7-x64.zip",
+    "sha256":  "d5fdebf677703ecc8b0de59d753f59dc3f9d2166ab50ca543c2d1217dfce589d",
+    "ed25519_signature":  "41TsqKnyOCJlMg1TdiQXz/y2ptBwiR/PHDJPcn2cwtYkC0kzoemIcXFT8nPaHHTqqKZw09GuSTnJCzJTCyYrCQ==",
+    "length":  2280450,
+    "notes":  "Native Windows QR code pairing window and Windows service tray recovery (Windows)."
 }
