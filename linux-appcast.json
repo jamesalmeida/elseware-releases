@@ -1,17 +1,17 @@
 {
     "version": "0.1.0",
-    "build": "2026.12.28.1",
-    "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.1/Elseware-Linux-0.1.0-2026.12.28.1-x86_64.tar.gz",
-    "sha256": "293bd57f6dca50107c929ca803b0ed285287b7b83031c0153600d92e40210d31",
-    "ed25519_signature": "gxW7oRiwUnjJEsq8tIR7Dkizj+9/I8kb3scgfOqKUOItcQ9rXvhSuaVHv+BTi/eLx7MTJ9Y0A8q46JlG7YLKDw==",
-    "length": 1299225,
-    "notes": "Elseware for Linux 0.1.0 (2026.12.28.1) \u2014 Wayland/Hyprland capture, VA-API HEVC, virtual displays, PipeWire monitor audio, and signed remote updates.",
+    "build": "2026.12.28.2",
+    "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.2/Elseware-Linux-0.1.0-2026.12.28.2-x86_64.tar.gz",
+    "sha256": "4ecddd37c1d7c0d811faf206570843025f649bcc0d044cc53f440dfb3a433c64",
+    "ed25519_signature": "3iEbJc+jGyc4htRTinlABfsDL2WBMuiBGY4Epqc5twONGlDzKhg9iwjB9/N+DSb2+K677HLRd5pfzieaYveRBQ==",
+    "length": 1363703,
+    "notes": "Swirling Elseware portal top-bar system tray icon with 8 colors, pairing QR, update checks, and remote-update toggle (Linux).",
     "arches": {
         "x86_64": {
-            "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.1/Elseware-Linux-0.1.0-2026.12.28.1-x86_64.tar.gz",
-            "sha256": "293bd57f6dca50107c929ca803b0ed285287b7b83031c0153600d92e40210d31",
-            "ed25519_signature": "gxW7oRiwUnjJEsq8tIR7Dkizj+9/I8kb3scgfOqKUOItcQ9rXvhSuaVHv+BTi/eLx7MTJ9Y0A8q46JlG7YLKDw==",
-            "length": 1299225
+            "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.2/Elseware-Linux-0.1.0-2026.12.28.2-x86_64.tar.gz",
+            "sha256": "4ecddd37c1d7c0d811faf206570843025f649bcc0d044cc53f440dfb3a433c64",
+            "ed25519_signature": "3iEbJc+jGyc4htRTinlABfsDL2WBMuiBGY4Epqc5twONGlDzKhg9iwjB9/N+DSb2+K677HLRd5pfzieaYveRBQ==",
+            "length": 1363703
         }
     }
 }
