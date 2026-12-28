@@ -1,9 +1,9 @@
 {
     "version":  "0.1.0",
-    "build":  "2026.12.28.7",
-    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.28.7/Elseware-Windows-0.1.0-2026.12.28.7-x64.zip",
-    "sha256":  "d5fdebf677703ecc8b0de59d753f59dc3f9d2166ab50ca543c2d1217dfce589d",
-    "ed25519_signature":  "41TsqKnyOCJlMg1TdiQXz/y2ptBwiR/PHDJPcn2cwtYkC0kzoemIcXFT8nPaHHTqqKZw09GuSTnJCzJTCyYrCQ==",
-    "length":  2280450,
-    "notes":  "Native Windows QR code pairing window and Windows service tray recovery (Windows)."
+    "build":  "2026.12.28.8",
+    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.28.8/Elseware-Windows-0.1.0-2026.12.28.8-x64.zip",
+    "sha256":  "8bd56c0e7d835b84e5f5aef79c9d1fc92867be434e23d270426ff78de44813d0",
+    "ed25519_signature":  "xFFOmWvZKAivvsu4mcfsmmM2f5hI373YHiznjGV34MHz6UIlRXyWT61gQ7xI331aj482aDvw+5uDijPfMlvkAA==",
+    "length":  2344956,
+    "notes":  "Obsidian Portal Windows dashboard, redesigned dialogs, and branded setup wizard (Windows)."
 }
