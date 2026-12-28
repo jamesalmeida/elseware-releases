@@ -1,0 +1,17 @@
+{
+    "version": "0.1.0",
+    "build": "2026.12.28.1",
+    "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.1/Elseware-Linux-0.1.0-2026.12.28.1-x86_64.tar.gz",
+    "sha256": "293bd57f6dca50107c929ca803b0ed285287b7b83031c0153600d92e40210d31",
+    "ed25519_signature": "gxW7oRiwUnjJEsq8tIR7Dkizj+9/I8kb3scgfOqKUOItcQ9rXvhSuaVHv+BTi/eLx7MTJ9Y0A8q46JlG7YLKDw==",
+    "length": 1299225,
+    "notes": "Elseware for Linux 0.1.0 (2026.12.28.1) \u2014 Wayland/Hyprland capture, VA-API HEVC, virtual displays, PipeWire monitor audio, and signed remote updates.",
+    "arches": {
+        "x86_64": {
+            "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.1/Elseware-Linux-0.1.0-2026.12.28.1-x86_64.tar.gz",
+            "sha256": "293bd57f6dca50107c929ca803b0ed285287b7b83031c0153600d92e40210d31",
+            "ed25519_signature": "gxW7oRiwUnjJEsq8tIR7Dkizj+9/I8kb3scgfOqKUOItcQ9rXvhSuaVHv+BTi/eLx7MTJ9Y0A8q46JlG7YLKDw==",
+            "length": 1299225
+        }
+    }
+}
