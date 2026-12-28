@@ -6,6 +6,22 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.28.4)</title>
+      <pubDate>Mon, 28 Dec 2026 14:58:33 GMT</pubDate>
+      <sparkle:version>2026.12.28.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Encrypted remote Terminal &amp;amp; SSH jump workspaces, zero-capture Trackpad-Only mode, Remote Files, Split Workspace, live host telemetry, Dashboard Folders, 3-finger gestures &amp;amp; Apple Pencil actions, app lock, Handoff, Siri Shortcuts, and connecting portal flash fix (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Encrypted Terminal, tmux &amp;amp; SSH Jump (iOS + Mac):&lt;/strong&gt; open a standalone encrypted PTY shell, attach/create persistent tmux workspaces, or jump to saved SSH targets over Elseware's Noise channel without screen capture or display adaptation, with a VT100/ANSI/256-color terminal canvas, quick control keys, and scrollback search.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Trackpad-Only Mode &amp;amp; Split Workspace (iOS + Mac):&lt;/strong&gt; switch any session to zero-capture Trackpad-Only companion mode (pausing video capture and encode while keeping live trackpad, gestures, and keyboard active), or dock Terminal, Files, or Live Activity beside/below the desktop in Split Workspace.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Non-Destructive Remote Files &amp;amp; Live Telemetry (iOS + Mac):&lt;/strong&gt; browse remote directories, preview text/code files up to 1 MiB, share/save files, upload atomically with collision renaming, and inspect live redacted host CPU, memory, disk, uptime, and power stats per device or across your fleet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Folders, Multi-Session Switcher, Gestures &amp;amp; Privacy (iOS + Mac):&lt;/strong&gt; organize devices into local folders with search and Grid/List view, set per-device Default Tap Actions, switch between active sessions or iPad windows, customize 3-finger Mac gestures (with an interactive Practice Area) and Apple Pencil actions, enable optional Face ID/Touch ID app lock, import Tailscale peers read-only, and launch via Siri Shortcuts or bidirectional Apple Handoff.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smoother Portal Reveal (iOS):&lt;/strong&gt; fixes the brief desktop flash around the connecting portal right before the reveal animation opens (#402).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.28.4/Elseware-0.1.0-2026.12.28.4.dmg" length="23179520" type="application/octet-stream" sparkle:edSignature="xU7NEje8b7KVB/xDLomXy9h63xnCqa+kQlRcEZCFxSOYc6PeNfLe6PpZURl8+G1AKs49kKM3D9Nj/pfNJzezBg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.27.1)</title>
       <pubDate>Sun, 27 Dec 2026 16:49:29 GMT</pubDate>
       <sparkle:version>2026.12.27.1</sparkle:version>
