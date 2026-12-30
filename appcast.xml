@@ -6,6 +6,21 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.29.1)</title>
+      <pubDate>Wed, 30 Dec 2026 01:45:12 GMT</pubDate>
+      <sparkle:version>2026.12.29.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;All-platform release: secondary display mirroring &amp;amp; closed-lid unlock on Mac, Linux workspace switcher, smooth PipeWire audio, dual-stack Linux pairing, and iOS watchdog/teardown fixes (iOS + Mac + Windows + Linux).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mac secondary-display mirroring &amp;amp; closed-lid unlock (&lt;code&gt;mac-0.1.0-2026.12.29.1&lt;/code&gt;):&lt;/strong&gt; automatically mirrors secondary physical displays onto the virtual display during sessions so off-screen dialogs and popups stay visible (with a &lt;strong&gt;Mirror secondary displays&lt;/strong&gt; setting to keep side displays extended) (#332, #428), and pauses MacBook availability cleanly while hardening closed-lid remote unlock and capture restart (#419).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Linux host workspace switcher, smooth audio &amp;amp; nearby pairing (&lt;code&gt;linux-0.1.0-2026.12.29.1&lt;/code&gt;):&lt;/strong&gt; adds a host-driven workspace switcher across the Linux host and iOS shortcut bar (#421), eliminates PipeWire audio choppiness with adaptive pacing and A/V PTS alignment (#413, #422), fixes dual-stack IPv4/IPv6 nearby computer pairing and adds &lt;strong&gt;Show Connection Addresses...&lt;/strong&gt; in the tray menu (#427), and ships the signed release installer and Arch/Omarchy packaging (#426).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;iOS watchdog hang fixes, teardown hardening &amp;amp; update badge (iOS):&lt;/strong&gt; fixes the Digital Rain &lt;code&gt;0x8BADF00D&lt;/code&gt; main-thread watchdog hang and rapid-reconnect audio/portal teardown races (#423, #425), pauses connecting and updating animations when the scene is inactive (#424), adds the Linux workspace switcher to the session bar (#421), and replaces device card update pills with a corner badge and portal updating overlay (#411).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Windows host alignment (&lt;code&gt;win-0.1.0-2026.12.29.1&lt;/code&gt;):&lt;/strong&gt; synchronized all-platform &lt;code&gt;0.1.0 (2026.12.29.1)&lt;/code&gt; release with the Obsidian Portal dashboard, dialogs, branded setup wizard, QR pairing, and protocol updates (#412, #421).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.29.1/Elseware-0.1.0-2026.12.29.1.dmg" length="23295235" type="application/octet-stream" sparkle:edSignature="VyrTF+BDOT5En12Y0AKqugVbe6Pcxyla9DBd1pH/93jISvPvxVntPypzw05lehxp2wkC/A9HLAU1+wtLX5hDDw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.28.5)</title>
       <pubDate>Mon, 28 Dec 2026 16:46:37 GMT</pubDate>
       <sparkle:version>2026.12.28.5</sparkle:version>
