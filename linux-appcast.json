@@ -1,17 +1,17 @@
 {
     "version": "0.1.0",
-    "build": "2026.12.28.2",
-    "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.2/Elseware-Linux-0.1.0-2026.12.28.2-x86_64.tar.gz",
-    "sha256": "4ecddd37c1d7c0d811faf206570843025f649bcc0d044cc53f440dfb3a433c64",
-    "ed25519_signature": "3iEbJc+jGyc4htRTinlABfsDL2WBMuiBGY4Epqc5twONGlDzKhg9iwjB9/N+DSb2+K677HLRd5pfzieaYveRBQ==",
-    "length": 1363703,
-    "notes": "Swirling Elseware portal top-bar system tray icon with 8 colors, pairing QR, update checks, and remote-update toggle (Linux).",
+    "build": "2026.12.29.1",
+    "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.29.1/Elseware-Linux-0.1.0-2026.12.29.1-x86_64.tar.gz",
+    "sha256": "ab10e272b445b5783baeec30345856cfa7011ea9e41dedf3560673d268425177",
+    "ed25519_signature": "6n+KBlhVbl+SS6JDpmVX/WIzmUjhCeq/B4na1d+hKqfddGjAIpJBAdgy7xKqvugACZ3A9JbOUZ/M95R8ylqcDA==",
+    "length": 1388067,
+    "notes": "Linux workspace switcher, smooth PipeWire audio with adaptive pacing and A/V PTS alignment, dual-stack IPv4/IPv6 nearby pairing with tray connection addresses, and signed release packaging (#413, #421, #422, #426, #427).",
     "arches": {
         "x86_64": {
-            "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.28.2/Elseware-Linux-0.1.0-2026.12.28.2-x86_64.tar.gz",
-            "sha256": "4ecddd37c1d7c0d811faf206570843025f649bcc0d044cc53f440dfb3a433c64",
-            "ed25519_signature": "3iEbJc+jGyc4htRTinlABfsDL2WBMuiBGY4Epqc5twONGlDzKhg9iwjB9/N+DSb2+K677HLRd5pfzieaYveRBQ==",
-            "length": 1363703
+            "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.29.1/Elseware-Linux-0.1.0-2026.12.29.1-x86_64.tar.gz",
+            "sha256": "ab10e272b445b5783baeec30345856cfa7011ea9e41dedf3560673d268425177",
+            "ed25519_signature": "6n+KBlhVbl+SS6JDpmVX/WIzmUjhCeq/B4na1d+hKqfddGjAIpJBAdgy7xKqvugACZ3A9JbOUZ/M95R8ylqcDA==",
+            "length": 1388067
         }
     }
 }
