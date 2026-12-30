@@ -1,9 +1,9 @@
 {
     "version":  "0.1.0",
-    "build":  "2026.12.29.1",
-    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.29.1/Elseware-Windows-0.1.0-2026.12.29.1-x64.zip",
-    "sha256":  "08ff181fe360ddacdd4c093662b18d86cd0bcb93833b1041a290777023dfe1f7",
-    "ed25519_signature":  "5+3ENQw3uDuHUV6DVPkaQFompzWz7PXXN3BMYnR2z3cfcW/FB5UP/yGWn+y1imbOIC3WzpUGtcOziRFcaeI9Bg==",
-    "length":  2347591,
-    "notes":  "All-platform release: secondary display mirroring \u0026 closed-lid unlock on Mac, Linux workspace switcher, smooth PipeWire audio, dual-stack Linux pairing, and iOS watchdog/teardown fixes (iOS + Mac + Windows + Linux)."
+    "build":  "2026.12.30.1",
+    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.30.1/Elseware-Windows-0.1.0-2026.12.30.1-x64.zip",
+    "sha256":  "99397d6371c0783a667e757a6f5001528f647492b683092ea6e97a3bce5a44f3",
+    "ed25519_signature":  "OKx/ivXJpvRFtuar0IixtMiHVRqj5kzSCzZ7CDYCqr/QNd2TUajHScWW3rGN1hpXSTf57OJtMnmM89lIMI4TAQ==",
+    "length":  2431600,
+    "notes":  "Remote file browsing, preview, download, and atomic upload on Windows hosts (Windows)."
 }
