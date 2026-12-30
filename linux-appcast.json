@@ -2,16 +2,16 @@
     "version": "0.1.0",
     "build": "2026.12.29.1",
     "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.29.1/Elseware-Linux-0.1.0-2026.12.29.1-x86_64.tar.gz",
-    "sha256": "ab10e272b445b5783baeec30345856cfa7011ea9e41dedf3560673d268425177",
-    "ed25519_signature": "6n+KBlhVbl+SS6JDpmVX/WIzmUjhCeq/B4na1d+hKqfddGjAIpJBAdgy7xKqvugACZ3A9JbOUZ/M95R8ylqcDA==",
-    "length": 1388067,
-    "notes": "Linux workspace switcher, smooth PipeWire audio with adaptive pacing and A/V PTS alignment, dual-stack IPv4/IPv6 nearby pairing with tray connection addresses, and signed release packaging (#413, #421, #422, #426, #427).",
+    "sha256": "76a21b4a4ab0585c9986ea91912473194ba007a5d09eff661bf221a9f53bebef",
+    "ed25519_signature": "2RXighyCeTjdzvpzBs6gNTgF7Nbj3G24k+shBsicA8teto/yOfAWKTv7klrG7H2SAJqRpyFrR1wLjWG3/1fNBA==",
+    "length": 1390149,
+    "notes": "Linux workspace switcher, smooth PipeWire audio with adaptive pacing and A/V PTS alignment, dual-stack IPv4/IPv6 nearby pairing with tray connection addresses, full build number in tray menu, and signed release packaging (#413, #421, #422, #426, #427, #429).",
     "arches": {
         "x86_64": {
             "url": "https://github.com/jamesalmeida/elseware-releases/releases/download/linux-0.1.0-2026.12.29.1/Elseware-Linux-0.1.0-2026.12.29.1-x86_64.tar.gz",
-            "sha256": "ab10e272b445b5783baeec30345856cfa7011ea9e41dedf3560673d268425177",
-            "ed25519_signature": "6n+KBlhVbl+SS6JDpmVX/WIzmUjhCeq/B4na1d+hKqfddGjAIpJBAdgy7xKqvugACZ3A9JbOUZ/M95R8ylqcDA==",
-            "length": 1388067
+            "sha256": "76a21b4a4ab0585c9986ea91912473194ba007a5d09eff661bf221a9f53bebef",
+            "ed25519_signature": "2RXighyCeTjdzvpzBs6gNTgF7Nbj3G24k+shBsicA8teto/yOfAWKTv7klrG7H2SAJqRpyFrR1wLjWG3/1fNBA==",
+            "length": 1390149
         }
     }
 }
