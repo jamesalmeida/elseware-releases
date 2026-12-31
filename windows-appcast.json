@@ -1,9 +1,9 @@
 {
     "version":  "0.1.0",
-    "build":  "2026.12.30.1",
-    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.30.1/Elseware-Windows-0.1.0-2026.12.30.1-x64.zip",
-    "sha256":  "99397d6371c0783a667e757a6f5001528f647492b683092ea6e97a3bce5a44f3",
-    "ed25519_signature":  "OKx/ivXJpvRFtuar0IixtMiHVRqj5kzSCzZ7CDYCqr/QNd2TUajHScWW3rGN1hpXSTf57OJtMnmM89lIMI4TAQ==",
-    "length":  2431600,
-    "notes":  "Remote file browsing, preview, download, and atomic upload on Windows hosts (Windows)."
+    "build":  "2026.12.31.1",
+    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.31.1/Elseware-Windows-0.1.0-2026.12.31.1-x64.zip",
+    "sha256":  "7b612386a5f7d757da5fdfe4272ddc92aefa4aaf89274c63cedbd478e860d91e",
+    "ed25519_signature":  "EmEid8WWYELe8uyFEev+Mfkh3lxKXTWL+k1MItZ+HFb0IyekMnzrQg8V/NoPzYoIEsaQOMNkb+F4nHJuxuwOBA==",
+    "length":  2431829,
+    "notes":  "Simple iOS-style keyboard, Picture in Picture \u0026 preserved background sessions, keyboard-chrome display controls, window-restore toggle on session end, and biometric app-lock fix (iOS + Mac + Windows + Linux)."
 }
