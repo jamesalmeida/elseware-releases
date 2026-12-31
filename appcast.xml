@@ -6,6 +6,21 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.31.1)</title>
+      <pubDate>Thu, 31 Dec 2026 08:33:12 GMT</pubDate>
+      <sparkle:version>2026.12.31.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Simple iOS-style keyboard, Picture in Picture &amp;amp; preserved background sessions, keyboard-chrome display controls, window-restore toggle on session end, and biometric app-lock fix (iOS + Mac + Windows + Linux).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Simple iOS-style keyboard &amp;amp; in-deck Emoji picker (iOS):&lt;/strong&gt; adds a &lt;strong&gt;Simple&lt;/strong&gt; keyboard option alongside &lt;strong&gt;Full&lt;/strong&gt; (switchable from the input mode chooser, session settings Keyboard panel, More settings, and Keyboard defaults) with a compact top row for Tab, modifiers, and side-by-side arrows, large iOS-style letter rows, &lt;code&gt;123&lt;/code&gt;/&lt;code&gt;#+=&lt;/code&gt;/&lt;code&gt;ABC&lt;/code&gt; symbols, dictation mic, and an in-deck emoji picker (#439).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Background sessions &amp;amp; Picture in Picture (iOS):&lt;/strong&gt; keeps remote desktop sessions alive across brief app switches and adds Picture in Picture support so your remote display stays visible while multitasking (#438).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cleaner display chrome &amp;amp; biometric lock fix (iOS):&lt;/strong&gt; removes the floating HUD overlay over the remote screen by moving display controls into the keyboard chrome (#434), and defers Face ID / Touch ID app-lock prompts until the window scene is active (#436).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Restore windows on session end toggle (iOS + Mac + Windows + Linux):&lt;/strong&gt; adds a synced toggle to control whether the host restores window frames when a session ends across macOS, Windows, and Linux hosts (#435), plus the full Linux build number in the tray menu (#429).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2026.12.31.1/Elseware-0.1.0-2026.12.31.1.dmg" length="23434819" type="application/octet-stream" sparkle:edSignature="wZMSzyDrFVbRUr9M6bFgO5tlLh/MBXGD7JXr7FjkMmOMrZ2vpFEVmKsXrZgqGM9ughdNMVv0xN8Nsek9rskTBg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.29.1)</title>
       <pubDate>Wed, 30 Dec 2026 01:45:12 GMT</pubDate>
       <sparkle:version>2026.12.29.1</sparkle:version>
