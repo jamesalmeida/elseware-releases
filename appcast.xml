@@ -6,6 +6,20 @@
     <description>Updates for Elseware for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2027.01.01.1)</title>
+      <pubDate>Sat, 02 Jan 2027 06:38:40 GMT</pubDate>
+      <sparkle:version>2027.01.01.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Sora display heading typography across iOS, Mac, Windows, and web, retained parked sessions reconnect fix, and refreshed UI icons (iOS + Mac + Windows).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Sora display headings (iOS + Mac + Windows + web):&lt;/strong&gt; adopts bundled SIL OFL &lt;strong&gt;Sora&lt;/strong&gt; (Bold and SemiBold) with tightened display tracking for main headings across iOS, iPadOS, iPhone Duo (including &lt;code&gt;Your Devices&lt;/code&gt; and navigation bar titles), macOS windows and the DMG installer, the Windows Obsidian Portal dashboard, pairing dialogs, and setup wizard, and &lt;code&gt;elseware.link&lt;/code&gt;, while keeping SF Pro / Segoe UI for UI labels and body text and SF Mono / Consolas for technical values.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Parked desktop session reconnect fix (iOS + Mac):&lt;/strong&gt; retains parked desktop sessions cleanly and prevents spurious &lt;code&gt;host_busy&lt;/code&gt; errors when reconnecting (#441).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Refreshed UI icons (iOS + Mac):&lt;/strong&gt; upgrades session-bar, Quick Actions, settings, pairing, home, shortcut-builder, and unlock icons to the reviewed SF Symbol set (#437).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/elseware-releases/releases/download/mac-0.1.0-2027.01.01.1/Elseware-0.1.0-2027.01.01.1.dmg" length="23795628" type="application/octet-stream" sparkle:edSignature="f5qwMNIS67+kXPijeM5EBoaeW7k2kLLSoh37h6eDJgclIJL0KziElDPP/yE/rTmqym5mnRpHckSrb7lLLOp/Cw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.31.1)</title>
       <pubDate>Thu, 31 Dec 2026 08:33:12 GMT</pubDate>
       <sparkle:version>2026.12.31.1</sparkle:version>
