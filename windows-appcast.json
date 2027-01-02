@@ -1,9 +1,9 @@
 {
     "version":  "0.1.0",
-    "build":  "2026.12.31.1",
-    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2026.12.31.1/Elseware-Windows-0.1.0-2026.12.31.1-x64.zip",
-    "sha256":  "7b612386a5f7d757da5fdfe4272ddc92aefa4aaf89274c63cedbd478e860d91e",
-    "ed25519_signature":  "EmEid8WWYELe8uyFEev+Mfkh3lxKXTWL+k1MItZ+HFb0IyekMnzrQg8V/NoPzYoIEsaQOMNkb+F4nHJuxuwOBA==",
-    "length":  2431829,
-    "notes":  "Simple iOS-style keyboard, Picture in Picture \u0026 preserved background sessions, keyboard-chrome display controls, window-restore toggle on session end, and biometric app-lock fix (iOS + Mac + Windows + Linux)."
+    "build":  "2027.01.01.1",
+    "url":  "https://github.com/jamesalmeida/elseware-releases/releases/download/win-0.1.0-2027.01.01.1/Elseware-Windows-0.1.0-2027.01.01.1-x64.zip",
+    "sha256":  "1905fc0bbaa575320c76588ab35ea2abb68e34e36b9cc5f8804ff323e4192d40",
+    "ed25519_signature":  "uTN0ZwCNd4hUX5lnL9GjV4xQsSnOWSwt2ahIETmAfo90USpwxE80kmfAgeg6/+OBLKq0UOYYVsfDyb12wJUIBQ==",
+    "length":  2613707,
+    "notes":  "Sora display heading typography across iOS, Mac, Windows, and web, retained parked sessions reconnect fix, and refreshed UI icons (iOS + Mac + Windows)."
 }
